@@ -89,6 +89,27 @@ Table `stages` : `id` (auto-incrément), `titre` (150), `entreprise` (100), `vil
 
 ## Captures d'écran
 
+### Base de données (phpMyAdmin)
+
+![Table stages](docs/phpmyadmin-table-stages.png)
+
+### Tests de l'API (Postman)
+
+| Test | Capture |
+| --- | --- |
+| GET /stages | ![GET stages](docs/postman-get-stages.png) |
+| GET /stages/1 | ![GET stage](docs/postman-get-stage-id.png) |
+| GET /stages/999 (404) | ![404](docs/postman-404-introuvable.png) |
+| GET /stages/abc (400) | ![400](docs/postman-400-id-invalide.png) |
+| GET /stages/ville/Rabat | ![Ville](docs/postman-get-ville-rabat.png) |
+| POST /stages (201) | ![POST](docs/postman-post-201.png) |
+| POST invalide (400) | ![POST 400](docs/postman-post-400-validation.png) |
+| Vérification dans phpMyAdmin après ajout | ![phpMyAdmin](docs/phpmyadmin-apres-ajout.png) |
+| PATCH /stages/6 (200) | ![PATCH](docs/postman-patch-200.png) |
+| PATCH /stages/999 (404) | ![PATCH 404](docs/postman-patch-404.png) |
+| DELETE /stages/6 déjà supprimée (404) | ![DELETE 404](docs/postman-delete-404.png) |
+
+
 ### Application
 
 | Liste et recherche | Filtre par ville |
@@ -110,23 +131,3 @@ Suppression avec confirmation :
 Version mobile (responsive, une seule colonne) :
 
 ![Version mobile](docs/app-mobile.png)
-
-### Base de données (phpMyAdmin)
-
-![Table stages](docs/phpmyadmin-table-stages.png)
-
-### Tests de l'API (Postman)
-
-| Test | Capture |
-| --- | --- |
-| GET /stages | ![GET stages](docs/postman-get-stages.png) |
-| GET /stages/1 | ![GET stage](docs/postman-get-stage-id.png) |
-| GET /stages/999 (404) | ![404](docs/postman-404-introuvable.png) |
-| GET /stages/abc (400) | ![400](docs/postman-400-id-invalide.png) |
-| GET /stages/ville/Rabat | ![Ville](docs/postman-get-ville-rabat.png) |
-| POST /stages (201) | ![POST](docs/postman-post-201.png) |
-| POST invalide (400) | ![POST 400](docs/postman-post-400-validation.png) |
-| Vérification dans phpMyAdmin après ajout | ![phpMyAdmin](docs/phpmyadmin-apres-ajout.png) |
-| PATCH /stages/6 (200) | ![PATCH](docs/postman-patch-200.png) |
-| PATCH /stages/999 (404) | ![PATCH 404](docs/postman-patch-404.png) |
-| DELETE /stages/6 déjà supprimée (404) | ![DELETE 404](docs/postman-delete-404.png) |
